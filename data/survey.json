@@ -1,0 +1,12 @@
+[{"asset": "SUB-7 breaker 12 phase A", "group": "SUB-7 breaker 12", "temp_c": 41.2, "load_pct": 60},
+ {"asset": "SUB-7 breaker 12 phase B", "group": "SUB-7 breaker 12", "temp_c": 40.8, "load_pct": 60},
+ {"asset": "SUB-7 breaker 12 phase C", "group": "SUB-7 breaker 12", "temp_c": 52.9, "load_pct": 60},
+ {"asset": "T-3 bushing H1", "group": "T-3 bushings", "temp_c": 58.0, "load_pct": 85},
+ {"asset": "T-3 bushing H2", "group": "T-3 bushings", "temp_c": 62.5, "load_pct": 85},
+ {"asset": "T-3 bushing H3", "group": "T-3 bushings", "temp_c": 57.6, "load_pct": 85},
+ {"asset": "Feeder 4 splice A", "group": "Feeder 4 splices", "temp_c": 33.1, "load_pct": 90},
+ {"asset": "Feeder 4 splice B", "group": "Feeder 4 splices", "temp_c": 31.4, "load_pct": 90},
+ {"asset": "Feeder 4 splice C", "group": "Feeder 4 splices", "temp_c": 31.2, "load_pct": 90},
+ {"asset": "MCC-2 lug L1", "group": "MCC-2 lugs", "temp_c": 30.0, "load_pct": 100},
+ {"asset": "MCC-2 lug L2", "group": "MCC-2 lugs", "temp_c": 30.4, "load_pct": 100},
+ {"asset": "MCC-2 lug L3", "group": "MCC-2 lugs", "temp_c": 30.2, "load_pct": 100}]
